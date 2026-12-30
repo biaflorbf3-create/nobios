@@ -1,0 +1,11 @@
+{
+  "createdAt": "2026-12-30T18:46:55.020Z",
+  "id": "pay_myahl8308wj37",
+  "contractId": "con_mvyfwaouwkrux",
+  "installmentId": "ins_mw8eec8v3fd0f0",
+  "amount": 262500,
+  "paidAt": "2026-12-30",
+  "method": "pix",
+  "paidBy": "per_bia",
+  "updatedAt": "2026-12-30T18:47:05.835Z"
+}
